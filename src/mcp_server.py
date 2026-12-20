@@ -94,7 +94,7 @@ its Paint tab with edit_image (layers, masks; snapshot=True for a generative fil
 of its Comp space with edit_comp (nodes, wires, keys, Write nodes) and render_comp (its Write
 nodes rendered in ComfyUI, or farm=True for the Deadline farm).
 A character in the viewer's 3D scene is rigged, posed and animated with animate_character;
-the rest of the 3D space (clips, cameras, keys, layers, renders, USD) with animate_scene,
+use animate_scene for car rigs, drift, suspension, motion paths, terrain, clips, cameras, keys, layers, renders and USD,
 and a turntable render of each clip with render_turntables (read the character-animation
 skill first). A plate's camera is tracked and solved in the viewer's matchmove with matchmove
 (lens, masks, tracks, solve, into the 3D space; read the matchmove skill first).

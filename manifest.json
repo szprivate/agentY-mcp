@@ -71,7 +71,7 @@
     },
     {
       "name": "animate_scene",
-      "description": "Work on the 3D scene open in the ComfyUI Image Viewer: clips, cameras, turntables, renders, keys, layers, terrain."
+      "description": "Edit the open Image Viewer 3D scene with car rigs, motion paths, terrain, clips, cameras, renders, keys and layers."
     },
     {
       "name": "apply_brainbriefing",
