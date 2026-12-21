@@ -386,14 +386,6 @@
       "description": "Stop a running LoRA training. With ``keep_last_checkpoint`` (default) the newest saved checkpoint is copied into ..."
     },
     {
-      "name": "marble_create_world",
-      "description": "Make a navigable Gaussian-splat world with World Labs Marble from one or more pictures (or a prompt)."
-    },
-    {
-      "name": "marble_export",
-      "description": "Get the files of a Marble world made by marble_create_world: SPZ or PLY splats, the collider mesh. Free (no credits). ..."
-    },
-    {
       "name": "matchmove",
       "description": "Track a plate's camera (and moving objects) in the ComfyUI Image Viewer's matchmove, step by step."
     },
@@ -604,6 +596,98 @@
     {
       "name": "web_search_images",
       "description": "Search the web for images using DuckDuckGo and return image URLs with metadata."
+    },
+    {
+      "name": "world_add_motion",
+      "description": "Bring part of the picture to life: a short seamless loop (the motion slot: Wan 2.2, starting and ending on the picture ..."
+    },
+    {
+      "name": "world_add_objects",
+      "description": "Put real 3D copies of an object in the picture into the world, where the picture shows them: the segment slot (SAM3) ..."
+    },
+    {
+      "name": "world_add_props",
+      "description": "Put made-up objects into a world \u2014 things the picture doesn't show: the object_image slot pictures it from your words, ..."
+    },
+    {
+      "name": "world_calibrate",
+      "description": "Match the world's look (exposure, fill, sun, fog, how much photographed light each surface keeps) to its reference ..."
+    },
+    {
+      "name": "world_choose_slot",
+      "description": "Choose which workflow fills a slot from now on (for every world)."
+    },
+    {
+      "name": "world_create",
+      "description": "Build a new walkable world from a reference picture; it opens in the viewer."
+    },
+    {
+      "name": "world_describe",
+      "description": "What a world is now: its items (ids, kinds, key settings), version and history notes, what the picture analysis found. ..."
+    },
+    {
+      "name": "world_edit",
+      "description": "Apply edit operations to a world as one new version (the viewer refreshes)."
+    },
+    {
+      "name": "world_environment",
+      "description": "Give a world a REAL environment: a photographed HDRI from the web (Poly Haven, CC0) that matches the picture \u2014 its sky, ..."
+    },
+    {
+      "name": "world_feedback",
+      "description": "The notes the user pinned in the world while walking it. Each carries the text, the spot (x, y, z), the view, and a ..."
+    },
+    {
+      "name": "world_find_templates",
+      "description": "Search the WHOLE workflow template library \u2014 the agent's own templates and every official ComfyUI template \u2014 for one ..."
+    },
+    {
+      "name": "world_list",
+      "description": "All worlds, with their current version and open feedback count."
+    },
+    {
+      "name": "world_make_material",
+      "description": "Give a terrain layer a real, TILEABLE PBR material."
+    },
+    {
+      "name": "world_make_sky",
+      "description": "Give an outdoor world a generated 360\u00b0 sky panorama (the sky slot), replacing the gradient sky. Interiors don't show ..."
+    },
+    {
+      "name": "world_open",
+      "description": "Show a world (or one of its versions) in the user's viewer."
+    },
+    {
+      "name": "world_rebuild",
+      "description": "Make a world again from the picture and depth it was made from, with some settings changed \u2014 its next version. Objects, ..."
+    },
+    {
+      "name": "world_resolve_feedback",
+      "description": "Mark notes as dealt with, with a reply the user sees. Resolve only notes a saved version actually addresses."
+    },
+    {
+      "name": "world_revert",
+      "description": "Go back to an earlier version (saved as a new version; nothing is lost)."
+    },
+    {
+      "name": "world_run_template",
+      "description": "Run ANY template from the library (world_find_templates) \u2014 or one of the pack's slot workflows by name \u2014 and get its ..."
+    },
+    {
+      "name": "world_scene_model",
+      "description": "Make ONE 3D model of the whole reference picture and build the world around it: the model stands where the picture is ..."
+    },
+    {
+      "name": "world_scene_model_options",
+      "description": "The ways to build a world around ONE 3D model of the whole picture \u2014 the engines to choose from (TRELLIS.2, Pixal3D, ..."
+    },
+    {
+      "name": "world_schema",
+      "description": "The world format: item kinds and ids, their fields and units, and every edit operation with its arguments. Read it ..."
+    },
+    {
+      "name": "world_slots",
+      "description": "The generative steps of world building (\"slots\": depth, segment, image_to_3d, texture_refine, texture_generate, ..."
     },
     {
       "name": "write_text_file",

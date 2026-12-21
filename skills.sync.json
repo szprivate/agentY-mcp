@@ -31,7 +31,7 @@
     },
     "character-animation": {
       "files": 1,
-      "sha256": "4579a60e5758a6e88e8c976d0e63ab28674beb61ac620d415a479b9b9fcb8f16"
+      "sha256": "d0bf6c265a63060a49999f9ef9ca7f95c6a03d376fc12d8f65ede11848a13560"
     },
     "custom-node-from-github": {
       "files": 1,
@@ -131,7 +131,7 @@
     },
     "worldlabs-atlas": {
       "files": 1,
-      "sha256": "504b4c6545da891e45dff7a34da3341426cb9225e8b286cd11c0faec814ecd7a"
+      "sha256": "af80cf3c8437e96ed02d89b387a15702cd8e6c6cd14a54ac747f087122aba327"
     }
   }
 }

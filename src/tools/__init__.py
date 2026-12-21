@@ -132,7 +132,6 @@ from agenty_core.tools.atlas_render import atlas_render_view, atlas_open_in_view
 from agenty_core.tools.atlas_camera_move import atlas_render_camera_move  # noqa: F401
 # All-round Atlas capture; a Gaussian splat trained locally from posed views (Brush).
 from agenty_core.tools.atlas_capture import atlas_capture_around  # noqa: F401
-from agenty_core.tools.worldlabs_marble import marble_create_world, marble_export  # noqa: F401
 from agenty_core.tools.splat_train import train_splat, splat_training_status  # noqa: F401
 # A splat built by World Labs from an Atlas world's posed views (posedImages2Splats).
 from agenty_core.tools.atlas_splat import atlas_views_to_splat  # noqa: F401

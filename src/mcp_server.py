@@ -116,7 +116,19 @@ mcp = FastMCP("agentY", instructions=INSTRUCTIONS)
 # structured_output disabled so each returns content blocks (text + images)
 # verbatim, matching their original behaviour.
 
+# A standalone plugin may still have the previous release of core pinned.
+try:
+    from agenty_core.tools.worlds import WORLD_TOOLS, set_image_analyzer
+except ModuleNotFoundError as exc:
+    if exc.name != "agenty_core.tools.worlds":
+        raise
+    WORLD_TOOLS = []
+    logger.warning("Update agentY-core to enable Worlds tools")
+else:
+    set_image_analyzer(T.analyze_image)
+
 _TOOLS = [
+    *WORLD_TOOLS,
     # ── Skills, for clients that cannot load them themselves ───────────────
     skills_mcp.list_skills,
     skills_mcp.read_skill,
@@ -232,9 +244,6 @@ _TOOLS = [
     T.train_splat,
     T.splat_training_status,
     T.atlas_views_to_splat,
-    # ── World Labs Marble: a ready splat world from pictures, SPZ / PLY export (WLT_MARBLE_API_KEY) ──
-    T.marble_create_world,
-    T.marble_export,
     # ── LoRA training: dataset, the user's review gate, local / hosted trainers ──
     T.lora_dataset_prepare,
     T.lora_dataset_set_captions,
